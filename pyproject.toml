@@ -1,0 +1,30 @@
+[project]
+name = "orac-node"
+version = "0.1.0"
+description = "Modular sync/async flow orchestration engine for intelligent systems"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [
+    { name = "Dr. Michael Morales", email = "michael@aedininsight.com" }
+]
+keywords = ["flow", "pipeline", "async", "execution", "orchestration", "graph", "workflow", "automation"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Topic :: Software Development :: Libraries",
+    "Topic :: System :: Distributed Computing"
+]
+
+[project.urls]
+"Homepage" = "https://github.com/aedininsight/orac-node"
+"Documentation" = "https://github.com/aedininsight/orac-node#readme"
+"Issue Tracker" = "https://github.com/aedininsight/orac-node/issues"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
